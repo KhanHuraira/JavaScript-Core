@@ -1,0 +1,608 @@
+JavaScript:
+
+	-> What is JavaScript?
+		- It is a programming language.
+	
+	-> Where it can be written?
+		- It can be written at perticuler JS file and also it can be written at console of any browser.
+		- Writing on browser console is a temporary code which will be removed after refresh or reload of page.
+		- JavaScript written in a file will be saved permanently.
+		
+	-> Variables in JavaScript :
+		- Variables are like containers in JavaScript, it is used to store values and objects.
+		- In JavaScript it is not compulsory to define type of variable.
+		- Three types of things can contain a variable in JavaScript.
+			1. Values
+			2. Undefined (means unknown value)
+			3. null (means empty or nothing)
+		- Any variable can store any type of values.
+		- Example :
+			intVar = 10;
+			floatVar = 10.2;
+			stringVar1 = 'single quotes string';
+			stringVar2 = "single quotes string";
+			booleanVar = true;
+			undefinedVar = undefined;
+			nullVar = null;
+		- Variable name can contain alphabets, numbers, $ and _.
+		- Variable name cast start with numbers in JavaScript.
+
+	-> var, let & const keywords :
+
+		1. var 
+			- var keyword is used to declare a variable in JavaScript from older versions(before 2015) of JavaScript.
+			- It's default value is undefined.
+			- Once a variable is declared with var keyword it can be declared multiple times.
+				Example : 
+					var num = 10;
+					var num = 20;
+					console.log("num : " + num);// 20(last variable will be considered)
+			- Variables declared with var keyword can be override or reinitialized.
+				Example :
+					var num = 20;
+					num = 25;
+					console.log("updated num : " + num);// 25
+			- Global scope.
+
+		2. let
+			- let keyword is used to declare a variables in JavaScript. It introduced in 2015.
+			- It's default value is undefined.
+			- Once a veriable is declared with let keyword it can't be declared again.
+			- Variables declared with let keyword can be override or reinitialized.
+				Example :
+					let num = 20;
+					num = 25;
+					console.log("updated num : " + num);// 25
+			- Block scope.
+
+		3. const
+			- Similar to final in Java.
+			- const keyword is used to declare a variables in JavaScript.
+			- Once a variable is declared with const keyword, it can neither be redeclared nor reinitialized.
+			- It is mandatory to initialize it at the time of declaration.
+			- Block scope.
+
+	-> Data Types in JavaScript
+		- There are many data types in JavaScript just like other languages but we dont have to mention it before declaring any variable.
+		- Data type is internally assigned according to the value of variable.
+		- Data type of a variable can be check using typeof operator.
+			Example : 
+				console.log(typeof <variable name>);
+		- Types of Data Types in JavaScript
+
+			1. number
+				- All the integers and floating point numbers are type of number in JavaScript
+
+			2. string
+				- Content written between single or double quotes are belongs to string.
+
+			3. boolean
+				- It can have two values true and false.
+			
+			4. undefined
+				- undefined belongs to undefined data type in JavaScript.
+
+			5. bigint
+				- The numeric values which is defined in BigInt(__); are belongs to bigint.
+
+			6. object
+				- null values belongs to object data type in JavaScript.
+				- Collection of data which stores multiple data in the form of key value pair are also belongs to object.
+	
+	-> Object :
+		- Object is collection of different data and variables.
+		- Objects in JavaScript can store the multiple data in the form of key value pair.
+			Example :
+				let student = {
+					sName : "Joe",
+					sRollNo : 10,
+					sCGPA : 9.3,
+					sIsPass : true
+				}
+				console.log(student);
+		- Values can be fetched from a collection or an object individually.
+			Example :
+				console.log(student.sCGPA);// <object name>.<key>
+				console.log(student["sName"]);// <object name>["<key>"]
+		- Value of a key can be re initialized even if the object declared with const.
+
+	-> Comments :
+		- Comments are the part of program or code which does not executes or does not produce any out put.
+		- It is written for developers, so that they can understand the code easily.
+		- Comments are not checked for syntax and errors.
+		- There are some types of comments in JavaScript
+			1. Single line comment
+				syntax : //_____
+			2. Multi line comment
+				syntax : /*
+						_____
+						_____
+						*/
+
+	-> Operators :
+		- Operators are used to perform operation on operands and data.
+		- Types of operators
+
+			1. Arithmetic operators (performs methametical operations)
+
+				i.		(+)		: addition				-> Example : a+b means sum of a and be
+				ii.		(-) 	: substraction			-> Example : a-b means diffrence of a and b
+				iii.	(/)	 	: division				-> Example : a/b means division of a and b
+				iv.		(*) 	: multiplications		-> Example : a*b means product of a and b
+				v.		(%) 	: Modulus				-> Example : a%b means 
+				vi.		(**)	: exponent				-> Example : a**b means a to the power b
+			
+			2. Unary operators
+
+				i. 		(++a)	: Pre Increment 	-> a = a + 1 : value will be incresed then used
+				ii. 	(a++)	: Post Increment	-> a = a + 1 : Value will be used then increse
+				iii. 	(--a)	: Pre Decrement		-> a = a - 1 : Value will be decresed then used
+				iv. 	(a--)	: Post Decrement	-> a = a - 1 : Value will be used then decresed
+
+			3. Assignment Operators
+
+				i. 		(=)			: assigns the value or object of right side into left 			-> a = b 	means value of b will be assigned in a
+				ii.		(operator=)	: performs operation between current variable and the given		-> a += 5	means a = a + 5
+										can worl with any arithmetic operator
+
+			4. Comparision Operartor
+
+				i.		(==)		: checks the values are equal or not withou matching their type
+				ii. 	(!=)		: if it is true then output will be inverse(false)
+				iii. 	(>)			: first value is greater, it'll return true
+				iv.		(<)			: first value is smaller, it'll return true
+				v.		(>=)		: greater than equal to if the first value is greate or equal to the second then out put will be true
+				vi.		(<=)		: less than equal to if the first value is smaller or equal to the second then out put will be true
+				viii.	(===)		: checks the value as well as types if both are same then return true
+
+			5. Logical Operartor
+
+				i.		(&&)		: if all the value is true then, it'll return true
+				ii.		(||)		: if any of the value is true, it'll return true
+				iii.	(!)			: if the value is true, it'll return inverse(false)
+
+	-> Conditional statements :
+
+		i.	if :
+			- Similar to java if statement
+			- syntax :
+				if(age >= 18){
+				    console.log("18 or above");
+				}
+
+		ii.	if else :
+			- Similar to java if else statement
+			- syntax :
+				if(age >= 18){
+				    console.log("18 or above");
+				} else {
+					console.log("below 18");
+				}
+
+		iii.if else & else if :
+			- Similar to java if else & else if statement
+			- syntax :
+				if(age > 18){
+					console.log("18 or above");
+				} else if(age == 18){
+					console.log("you are 18")
+				}else {
+					console.log("below 18");
+				}
+
+		iv.	Ternary operator :
+			- Similar to java ternary operator
+			- syntax :
+				let output = age >= 18 ? "18 or above" : "below 18" ;
+
+	-> Looping statements :
+
+		i.	for loop
+			- Similar to java for loop
+			- syntax :
+				for(let i = 1 ; i <= 5 ; i++){
+					console.log(i);
+				}
+
+		ii.	while loop
+			- Similar to java for loop
+			- syntax :
+				let i = 1;
+				while(i <= 5){
+					console.log(i++);
+				}
+
+		iii.do while loop
+			- Similar to java for loop
+			- syntax :
+				let i = 1;
+				do{
+					console.log(i++);
+				} while(i <= 5);
+
+		iv. for of loop
+			- Work as a iterator for strings and arrays.
+			- syntax :
+				let s = "JavaScript";
+				for (const i of s) {
+					console.log(i);
+				}
+
+		v.	for in loop
+			- Work as iterator for objects and arrays.
+			- syntax :
+				const obj = {
+					name : "joe",
+					city : "mum"
+				};
+				for (const i in obj) {
+					console.log("key :" , i , ":: value :" , obj[i]);
+				}
+
+		vi. for each loop/method
+			- It is a method of Array.
+			- It is used to fetch or manipulate data one by one from an array.
+			- It works with a function in the parameter of the forEach method, this method can have 3 parameters 1st:value index wise, 2nd:index number, 3rd: array itself.
+			- syntax :
+				arr.forEach( function fun(val){
+					console.log(val);
+				} );
+						or
+				arr.forEach( (val) =>{
+					console.log(val);
+				} );
+
+	-> Strings
+		- Strings are the sequence of charachters.
+		- Whatever is written in string are considered as value even it contains variable name or some vaalue it will be treated as value.
+		- In JavaScript string can be surround between single as well as double quotes.
+			Example : 
+				let str1 = "it is string 1";		valid
+				let str2 = 'it is string 2';		valid
+		- In JavaScript there are many inbuilt properties and functions are provided to work with string.
+
+	-> Template literals
+		- It is similar to string.
+		- Its value will be surrounded by backtick (`).
+			Example :
+				let tl = `it is a Template literals`; // output : it is a Template literals
+		- It can contain expressions and prints its value withe the help of ${} without seperating variables and string by comma and quotes.
+			Example :
+				let tl = `price of pen is ${price}`; // output : price of pen is 10
+		- This property is also kmown as string interpolation.
+
+	-> Arrays
+		- Arrays are collection of data, object or items.
+		- It can store homogeneous and heterogeneous types of data.
+		- Array can be printed on console just writing its variable name in console.log(__);
+		- Elements of arrays can be accessed individually by its index values, It can also be iterated using loops.
+		- Elements of arrays can be changed using its index value.
+		- If length of an array is 5 and the value at 8th index is asked which is not existing then it'll return undefined.
+		- If an array was declared with size of 10, it can be grow at runtime by adding extra index.
+		- syntax :
+			let arr = [0,1,2,3,4,5,6,7,8,9];
+
+	-> Functions
+		- Finctions are a set of rules/commands and codes.
+		- In JavaScript function can be passed as parameter.
+		- It provide reusibility of code, write once and use multiple times.
+		- There are mainly two types of functions:
+			i.	predefined functions
+			ii.	user defined functions
+		- Functions can take input, produce out and can return some data or values.
+
+		i.	Predefined functions
+			- Predefined functions are the function which built in JavaScript.
+			- These can be invoked using objects or variables.
+
+		ii. User defined functions
+			- User defined functions are defined by user and used by user.
+			- It is defined with function keyy word.
+			- It can have parameter or parameters.
+			- It can have return value, but there is no need to define any return type like Java.
+			- Name of a function is an identifier, user can give it any name which will use to invoke.
+			- Parantheses are used in defining or calling a function.
+				Function defination Example :
+					function fun(){
+						console.log("it is fun() function");
+					}
+				Function calling Example :
+				fun(); (if fun onlyy executed it'll return the function defination)
+			- There are some types of user defined functions :
+				i.	return type functions	> which return some value or data but there is no need to define any return type like Java.
+				ii.	parameterised functions	> It can have one or more parameters, while invoking it we have to match arguments with parameters of function.
+				iii.arrow functions			> It is a compressed type of a function which is used in modern JavaScript.
+					syntax :
+						const arrowSum = (a, b) => {
+							console.log(a+b);
+						}
+				iv.	Higher order function	> which takes a function as an argument or returns a function
+
+	-> Dom (Document Object Model):
+
+						window
+							|
+						document
+							|
+				html(Hyper Text Markup Language)
+						/    			\
+					  head     			body
+					/  |  	|    \    	 /\
+				meta meta title link  	/  \
+									   /    \
+									  div  	 \
+									/ |  | \  \
+								img h1  p  div \
+												\
+												script
+
+		- When a page is loaded, browser creates its DOM.
+		- Each and every element of html can be accessed with that object which is accessable be window object and its name is document.
+		- There are many ways to accesse the elements of html in JavaScript.
+			i.	using childnodes[]
+			ii.	using element id : document.getElementById("___");				- if not exist returns null
+			iii.using element class : document.getElementsByClassName("___");	- if exist returns HTMLCollection else HTMLCollection with 0 length
+			iv. using tag name : document.getElementsByTagName("___");			- if exist returns HTMLCollection else HTMLCollection with 0 length		
+			v. using query selector : document.querySelector("___");	- if exist returns node
+									: document.querySelectorAll("___");	- if exist returns list of nodes
+									(querySelector and querySelectorAll can take id, class and tagName as parameter
+										id as parameter : should be followed by #
+										class as parameter : should be followed by .)
+		- Properties :
+			i.	tagName : returns the name of tag
+			ii.	innerText : returns the text content of element and all its children
+			iii.innerHTML : returns plain text or HTML contents in element
+			iv.	textContent : similar to innerText, but also works with hidden elements.
+
+		- DOM tree
+			i.	Text node
+			ii.	Comments
+			iii.Elements
+
+	-> DOM Manipulation
+
+		. Attributes
+			- It allows to manipulate attributes of HTML dynamically.
+
+			i. getAttribute("___");
+				- It can help to get any attribute of an element
+				- Takes attribute name as argument and returns the attribute value.
+
+			ii. setAttribute("___", "___");
+				- It can help to update value of an attribute.
+				- Takes two arguments, attribute name which value is going to be changes and the updated value.
+
+			iii.classList
+				- It helps to add new class by keeping previous class.
+				- _element_.classList.add("___") will add a new class in element without removing previous one.
+				- _element_.classList.remove("___") will remove a single class of an element and keeps other classes.
+
+			iv.	style
+				- It allows to make changes in styling of an element.
+				- All the styling given by style attribute in JavaScript are added as inline css.
+
+		. New element creation
+			- With the help of document.createElement("___"), an element can be created.
+			- It takes tag name as an argument.
+			- It returns that new element.
+			- After creating it'll not appear on the page until we place it.
+			- There four places where an element can be placed after selecting an already existing element
+				
+				1.	document.querySelector("_existing element_").append(_new element_);
+					- item will be placed inside the existing element at very end(as a last child).
+
+				2. document.querySelector("_existing element_").prepend(_new element_);
+					- item will be placed inside the existing element at very first(as a first child).
+
+				3. document.querySelector("_existing element_").before(_new element_);
+					- item will be placed before the existing element.
+
+				4. document.querySelector("_existing element_").before(_new element_);
+					- item will be placed after the existing element.
+
+		. Removing element
+			- An element can be removed or deleted using remove method in JavaScript.
+			- Example:
+				_element_.remove();
+
+	-> Window Object
+		- It is a global object and it has many properties and functionalities.
+		- It represents an open windoew on browser.
+		- It is browser's object and created by browser.
+		- console.log() is also a part of this object.
+
+	-> Events
+		- The change is the state of an object is known as Event.
+		- Events generally used to trigger some operations.
+		- Types of Events:
+			i.	Mouse events (click, double click, etc)
+			ii.	Keyboard events (keypress, key up, key down)
+			iii.Form events
+			iv.	Print event, etc
+
+		. Event handling
+			- It is a technique to to handle an event when it occurs.
+			- It can be handled in line and also in JS file.
+			- If event is handled at inline as well as in JS file then the priority will be given to JS file.
+			- If an event is handled more than once then the last handled will be coonsidered.  
+			- Parameter of handler method can contain, It can keep track of the occured event.
+
+		- EventListner
+			- It is the best way of handling event.
+			- With the help of EventListner, we can handle event with different handler.
+			- With the help of addEventListner(), event can be added.
+			- With the help of removeEventLiistner(), eventt can be removed.
+			- Both functions take two parameters one is event name and amother is call back function(event handler function).
+
+	-> OOPS
+
+		. Classes & Objects
+
+			. Class :
+				- Class is a blueprint of an object.
+				- It can contains methods constructors and variables.
+				- syntax : class <class name>{
+								<class content>
+							}
+
+
+			. Object :
+				- A JavaScript object is an entity having state and behaviour(properties and method).
+					Example - Direct Object :
+						const student = {
+							name : "student1",
+							marks : 92.26,
+							getMarks : function (){
+								return this.marks;
+							}
+						};
+
+						console.log("Student name is", student.name);
+						console.log("Student got", student["marks"], "marks");
+						console.log(student.getMarks);
+						console.log(student.getMarks());
+
+							- Object of a class :
+							<let_var_const> <variable> = new <class name>();
+
+			. Prototype :
+				- Every JavaScript objects have a special property called prototype which is also an object which contains predefined methods and properties.
+				- Prototype is simply a reference to an object.
+				- User defined methods and properties can also be included in a prototype.
+					Example : const employee = {
+									calcTax(){
+										console.log("10% tax is applicable");
+									}
+								};
+
+								const emp1 = {
+									salary : 100000
+								};
+
+								const emp2 = {
+									salary : 150000
+								};
+
+								emp1.__proto__ = employee;
+								emp2.__proto__ = employee;
+				
+				- When an object and its prototype have same method then the method of object will be used.
+
+			. Inheritance :
+				- It is a piller of which is used to inherit properties of one object into another.
+				- It is done using extend keyword.
+				- It provides code reusability.
+
+			. Overriding :
+				- When two classes have parent child relationship and contains method with same name and same parameter then it is called method Overriding.
+
+			. Super keyword :
+				- Super keyword refers to immediate parent class object.
+				- It is used to diffrentiate between current class and parent class method and properties which has same name.
+				- In child class cunstructor before using this or super keyword it is requrired to call super constructor like super();
+
+	-> Sync
+
+		. Synchronus:
+			- It means program will run in aperticuler sequesnce.
+			- One task at a time other task must wait for previous task to complete its execution.
+			
+		. Asynchronus:
+			- It means if a task is taking some time in execution and other are ready to execute then the other task will be executed.
+			- Whenever the previous task witing or execution time will completed then it will execute.
+			- Example : console.log(1);
+						setTimeout(() => {
+							console.log(2);
+						}, 5000);
+						console.log(3);
+
+	-> Callback Functions
+		- A function which is passed as an argument to another function is called as callback function.
+		- Example : const sum = (a, b) => {
+						return a+b;
+					}
+
+					function sumCallBack(a, b, fun){
+						console.log(fun(a,b));
+					}
+
+					sumCallBack(10, 20, sum); 
+
+	-> Callback Hell
+		- Callback hell is a situtation when a function takes a callback as an argumnet which also takes a function as argument.
+		- In other words we can say the situation of nested call backs are called callback hell.
+		- Example : function getData(dataId, fun){
+						setTimeout(() => {
+							console.log("Data", dataId);
+							if(fun) fun();
+						}, 2000);
+					}
+
+					getData(1, () => {
+						getData(2, () => {
+							getData(3);
+						});
+					});
+
+	-> Promises
+		- It is a solution to callback hell.
+		- The concept of promise is simple, the concept is given task will be completed  it can be resolved or rejected.
+		- It is object in JavaScript.
+		- Promise is for eventual completion of task.
+		- A promise object can be in any of the three phases.
+			i. 	pending (unfulfilled)
+			ii.	resolve (fulfilled)
+			iii.reject 
+		- Promise object provides two methods.
+			i.	then(_) - prpmise.then((res)=>{___}) 
+				- It can contain code in callback function of parameter which we want to run when promise successfully completed.
+				- The parameter of callback function contain veriable which stores the result messagge.
+			ii.	catch(_) - promise.catch((err)=>{__}) 
+				- It can also contain code in callback function of parameter which we want to run when promise is rejected.
+				- The parameter of callback function contain veriable which stores the error messagge.
+
+	-> Async-Await
+		- Async is a keyword which is used with functions in JavaScript.
+		- If a async function is not returning a promise explicitly then it will be returned implicitly byy JavaScript.
+		- It alwasy returns promise object. 
+
+		- Await pauses the execution of it s surrounding async function until promised is setteled.
+
+		- Example : async function ___() {
+						await getData("data1");
+						await getData("data2");
+						await getData("data3");
+					}
+
+		-> Fetch API
+			- It provides an interface to interact with an API.
+			- It uses request and response object.
+			- The fetch() is used to fetch resources or data.
+			- fetch() by default sends a get request.
+			- When data is fetched from an API then it returns data in XML or JSON format.
+			- To convert a JSON object in to JavaScript object json() is used.
+			- Syntax : fetch(URL);
+			- By default it sents GET request but it can be changed.
+			- Syntax : fetch(URL, {method: "___"});
+
+
+	-> IIFE (Immediatly Invoked Function Expression)
+		- It is a function that is invoked as soon as it is initialized.
+
+		i.		( function (){
+					_____
+					}
+				) ();
+
+		ii.		( () => {
+					_____
+					}
+				) ();
+
+		iii.	( async () => {
+					_____
+					}
+				) ();
+
+console.log() : Used to print on console
+console.dir() : Used to display properties and methods of an object
